@@ -335,7 +335,7 @@
             "open_issues": 0,
             "owner": "Calslock",
             "repo": "wootinstaller",
-            "stars": 5,
+            "stars": 6,
             "topics": []
           },
           "first_seen": "2026-08-28T07:00:12.042Z"
@@ -361,7 +361,7 @@
                 "language": "C#",
                 "license": "LGPL-2.1",
                 "last_commit": "2026-05-19T12:40:58Z",
-                "open_issues": 21,
+                "open_issues": 22,
                 "owner": "DarthAffe",
                 "repo": "RGB.NET",
                 "stars": 420,
@@ -645,7 +645,7 @@
                 "open_issues": 2,
                 "owner": "WootingKb",
                 "repo": "wooting-design",
-                "stars": 169,
+                "stars": 171,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:00:12.042Z"
@@ -660,7 +660,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:51:32.101Z",
+    "last_updated": "2026-11-29T03:53:01.431Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of awesomeness around Wooting keyboards",
