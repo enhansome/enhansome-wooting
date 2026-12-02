@@ -15,8 +15,8 @@ A collection of Wooting related awesomeness!
 ## Integrations
 
 * [Woot-verlay](https://github.com/DjCrqss/Woot-verlay) ⭐ 94 | 🐛 12 | 🌐 JavaScript | 📅 2025-11-16 Inspired by the Analog Overlay for OBS, but makes use of the Analog SDK to give full analog visualisation. By DjCrqss
+* [AnalogSense](https://github.com/Sainan/AnalogSense) ⭐ 13 | 🐛 4 | 🌐 C++ | 📅 2026-10-27 A mod that patches analog input into Cyberpunk 2077 and Grand Theft Auto V.
 * [Analog Overlay for OBS](https://github.com/DarrenVs/analog_keyboard_overlay) ⭐ 12 | 🐛 1 | 🌐 JavaScript | 📅 2024-06-26 [(Demo)](https://darrenvs.github.io/analog_keyboard_overlay/) A browser plugin for OBS Studio with an overlay that displays (virtual)controller axes as a keyboard for those who want to show off their analog keyboards on stream/recordings
-* [AnalogSense](https://github.com/Sainan/AnalogSense) ⭐ 11 | 🐛 4 | 🌐 C++ | 📅 2026-10-27 A mod that patches analog input into Cyberpunk 2077 and Grand Theft Auto V.
 * [Kerbal Space Program plugin](https://github.com/Kristallranke/KSPW00tNow) ⭐ 5 | 🐛 1 | 🌐 C# | 📅 2024-10-26 A plugin for Kerbal Space Program which adds support for Wooting keyboards
 * [Space Engineers WootingPlugin](https://github.com/Garbius/WootingPlugin) ⭐ 4 | 🐛 4 | 🌐 C# | 📅 2026-03-16 Plugin that adds analog control to various elements in Space Engineers
 * [Space Engineers Analog Wheels](https://github.com/Garbius/SEAnalogWheels) ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2023-11-11 This is a plugin for Space Engineers that allows analog control of the brakes and throttle of wheeled vehicles.
@@ -32,7 +32,7 @@ A collection of Wooting related awesomeness!
 ## Libraries
 
 * [RGB.NET](https://github.com/DarthAffe/RGB.NET) ⭐ 420 | 🐛 22 | 🌐 C# | 📅 2026-05-19 .NET SDK for controlling RGB across various manufacturers
-* [Wooting Analog SDK](https://github.com/WootingKb/wooting-analog-sdk) ⭐ 235 | 🐛 30 | 🌐 Rust | 📅 2026-07-28 SDK for reading the analog data from analog keyboards
+* [Wooting Analog SDK](https://github.com/WootingKb/wooting-analog-sdk) ⭐ 236 | 🐛 30 | 🌐 Rust | 📅 2026-07-28 SDK for reading the analog data from analog keyboards
 * [Wooting RGB SDK](https://github.com/WootingKb/wooting-rgb-sdk) ⭐ 86 | 🐛 8 | 🌐 C | 📅 2026-10-26 SDK for controlling the RGB of Wooting keyboards
 * [OpenRGB](https://gitlab.com/CalcProgrammer1/OpenRGB) Open source & cross-platform RGB lighting control that doesn't depend on manufacturer software (with support for Wooting Keyboards)
 
@@ -52,4 +52,4 @@ A collection of Wooting related awesomeness!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
